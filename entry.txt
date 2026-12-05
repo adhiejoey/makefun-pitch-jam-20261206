@@ -1,0 +1,4 @@
+Name: Mapmaker's Gambit
+Hook: You draw the dungeon you must survive, and the ink remembers every mistake you made last run.
+Core loop: In the first 30 seconds you sketch three rooms, one trap and a single secret door on a blank map, then your hero walks in and you can only save them by opening or slamming the two doors you drew.
+Why replay: Each run's map is stitched onto the last, so the dungeon keeps growing out of your own old traps, and your fallen hero returns as the ghost boss guarding the exit — beat them to steal back their map.
